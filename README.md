@@ -2,6 +2,11 @@
 
 Self-taught software developer with 8+ years of experience building software, automation tools, and digital solutions.
 
+[![npm](https://img.shields.io/npm/v/@senpai295/rateshield)](https://www.npmjs.com/package/@senpai295/rateshield)
+[![Go Reference](https://pkg.go.dev/badge/github.com/senpai295/rateshield-golang.svg)](https://pkg.go.dev/github.com/senpai295/rateshield-golang)
+![Open issues](https://img.shields.io/github/issues/Otaku-senpai/ASC-Bugs)
+![Closed issues](https://img.shields.io/github/issues-closed/Otaku-senpai/ASC-Bugs)
+
 ## 🚀 Currently
 
 - Founder and lead developer of **[ASC (Anime Senpai Collection)](https://animesenpaicollection.com/)**, since April 2017
@@ -44,8 +49,10 @@ Self-taught software developer with 8+ years of experience building software, au
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
+
 ## 📫 Connect
 
 - Website: [botcontrol.xyz](https://botcontrol.xyz)
 - ASC: [animesenpaicollection.com](https://animesenpaicollection.com/)
 - GitHub: [@senpai295](https://github.com/senpai295)
+- Bug reports and feature requests for the Main Bot: [ASC-Bugs](https://github.com/Otaku-senpai/ASC-Bugs)
